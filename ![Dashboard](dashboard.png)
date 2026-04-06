@@ -1,0 +1,120 @@
+# RETAIL-SALES
+# 🛍️ RETAIL SALES ANALYSIS REPORT
+
+## 📌 1. Introduction
+
+Retail businesses generate large amounts of data from daily transactions. Analyzing this data helps in understanding sales performance, customer preferences, and business growth. This project focuses on building an interactive dashboard using Power BI to analyze retail sales data effectively.
+
+---
+
+## 📌 2. Objectives of the Study
+
+* To analyze overall retail sales performance
+* To identify profitable products and categories
+* To understand customer buying patterns
+* To visualize region-wise and time-based sales trends
+* To support decision-making using data insights
+
+---
+
+## 📌 3. Tools & Technologies Used
+
+* **Power BI Desktop** – For data visualization
+* **Excel/CSV Files** – For dataset storage
+* **DAX (Data Analysis Expressions)** – For calculations and measures
+
+---
+
+## 📌 4. Data Description
+
+The project uses two datasets:
+
+### 🔹 Retail Sales Data
+
+* Order ID
+* Product Name
+* Category
+* Sales Amount
+* Quantity
+* Profit
+* Order Date
+* Region
+
+### 🔹 Customer Data
+
+* Customer ID
+* Customer Name
+* Segment
+* Location
+
+Both datasets are linked using a common column (Customer ID).
+
+---
+
+## 📌 5. Data Preparation
+
+* Removed duplicate records
+* Handled missing values
+* Converted data types (date, numeric fields)
+* Established relationships between tables
+* Created calculated columns and measures
+
+---
+
+## 📌 6. Key Measures (DAX)
+
+* **Total Sales** = SUM(Sales Amount)
+* **Total Profit** = SUM(Profit)
+* **Profit Margin** = Profit / Sales
+
+---
+
+## 📌 7. Dashboard Components
+
+The dashboard includes the following visualizations:
+
+* 📊 **Line Chart** – Sales trend over time
+* 📊 **Bar Chart** – Category-wise sales
+* 🍩 **Pie/Donut Chart** – Sales distribution
+* 📌 **Cards** – Total Sales, Profit, Profit Margin
+* 🌍 **Map** – Region-wise sales analysis
+* 🎛️ **Slicers** – Filters for Date, Region, Category
+
+---
+
+## 📌 8. Analysis & Findings
+
+* Certain product categories generate higher sales and profit
+* Sales show variation across different months (seasonal trends)
+* Some regions contribute significantly more revenue
+* A few products have high sales but low profit margins
+
+---
+
+## 📌 9. Conclusion
+
+The Power BI dashboard provides a clear and interactive way to analyze retail sales data. It helps businesses track performance, identify opportunities, and make informed decisions. This project demonstrates how data visualization can improve business understanding.
+
+---
+
+## 📌 10. Limitations
+
+* Data is limited and may not represent real-world complexity
+* No real-time data integration
+* Limited advanced analytics
+
+---
+
+## 📌 11. Future Scope
+
+* Integration with live databases
+* Use of AI-based forecasting
+* Advanced customer segmentation analysis
+* Improved dashboard design and interactivity
+
+---
+
+## 📌 12. References
+
+* Microsoft Power BI Documentation
+* Online tutorials and learning resources
